@@ -1,5 +1,7 @@
 # Paulo shared-dotnet
 
+> **DEPRECATED for Epilogik suite products.** Use [`Epilogik.Shared`](https://github.com/Epilogik/shared-dotnet) (v1.3.0+) instead — it now includes MinIO/S3 `IObjectStorage`. Keep `Paulo.Shared` only for personal/homelab apps that are not part of the Epilogik suite.
+
 NuGet packages published to [GitHub Packages (pauloprsdesouza)](https://github.com/pauloprsdesouza?tab=packages):
 
 | Package | Contents |
